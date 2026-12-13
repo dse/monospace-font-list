@@ -12,6 +12,8 @@ https://github.com/ouonline/ZhiMaMono
 
 https://web.archive.org/web/20060422223800/http://www.arcavia.com/Software/ProgFont/
 
+https://www.behance.net/gallery/250585821/Top-15-Monospace-Fonts/?daily-type-specimen&utm_source=Pinterest&utm_medium=organic
+
 -   Revisit to look for all instances of the following:
     -   Courier (did myfonts)
     -   Prestige (did myfonts)
